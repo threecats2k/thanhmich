@@ -5073,3 +5073,9 @@ smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
 adingo.jp, 34964, RESELLER
 pubnative.net, 1018439, RESELLER, d641df8625486a7b
 smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
+
+#update 9/12/2026 - inmobi
+inmobi.com, 17bedf690c514e6bb5ec0d3049f82641, DIRECT, 83e75a7ae333ca9d
+smartbid.ai, SMB30004, RESELLER, 98eb473904e71631
+triplelift.com, 14851, RESELLER, 6c33edb13117fd86
+nativo.com, 2462, RESELLER, 59521ca7cc5e9fee
