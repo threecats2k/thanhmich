@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Spam Shield Pro</title>
+<meta name="description" content="Privacy Policy for Spam Shield Pro, the caller-ID, spam blocker and dialer app by Thanh Mich LTD.">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<style>
+  :root {
+    --bg: #f7faf9;
+    --card: #ffffff;
+    --text: #1f2933;
+    --muted: #6b7280;
+    --accent: #2d8650;
+    --accent-dark: #1e5a35;
+    --accent-soft: #e8f3ec;
+    --border: #e5e7eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+  header.page-head {
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  header.page-head h1 { margin: 0 0 6px; font-size: 26px; }
+  header.page-head p { margin: 0; opacity: .9; font-size: 14px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 28px 8px;
+    margin-top: -28px;
+    box-shadow: 0 1px 3px rgba(16,24,40,.06);
+  }
+  h2 { font-size: 19px; margin-top: 34px; color: var(--accent-dark); border-bottom: 2px solid var(--border); padding-bottom: 8px; }
+  h3 { font-size: 16px; margin-top: 22px; }
+  p, li { color: var(--text); font-size: 15px; }
+  ul { padding-left: 22px; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--accent-dark); font-weight: 600; }
+  tr:nth-child(even) td { background: #fafbfc; }
+  code { font-size: 13px; background: #f1f5f3; padding: 1px 5px; border-radius: 4px; }
+  .safety {
+    background: #fde8e8;
+    border: 1px solid #f0a8a8;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 18px 0;
+    font-size: 14px;
+  }
+  a { color: var(--accent); word-break: break-word; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; padding: 18px 0; border-top: 1px solid var(--border); }
+  footer a { color: var(--muted); }
+  .meta { color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <h1>Privacy Policy</h1>
+  <p>Spam Shield Pro · Thanh Mich LTD</p>
+</header>
+<div class="wrap">
+  <div class="card">
+    <p class="meta"><strong>Effective date:</strong> December 18, 2026</p>
+    <p>Spam Shield Pro ("the App", "we", "us") is developed and operated by <strong>Thanh Mich LTD</strong>
+      ("Developer"). This Privacy Policy explains what information the App accesses, what we actually
+      collect and transmit off your device, and what stays on your device. We wrote it to match what the
+      App's code does — not a generic template.</p>
+    <p>If you have questions, contact us at <a href="mailto:thanhmichltd@gmail.com">thanhmichltd@gmail.com</a>.</p>
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li>Spam Shield Pro does <strong>not</strong> require you to create an account or sign in.</li>
+      <li>Caller-ID, spam-risk scoring, and number lookup are performed <strong>entirely on your device</strong>,
+        against a database bundled with the App and a local cache. Your contacts, call history, and the
+        numbers you look up are <strong>not</strong> sent to our servers or to any third party for this
+        purpose.</li>
+      <li>The optional <strong>Ringtones &amp; Wallpapers</strong> feature downloads its content library from a
+        content-delivery network (Bunny.net). Photos and audio files you pick for it stay on your device and
+        are never uploaded (see Section 3).</li>
+      <li>The App uses third-party advertising, analytics, and crash-reporting SDKs (listed in Section 5),
+        which do collect device/advertising identifiers and usage data as described below.</li>
+      <li>The App has no in-app purchases; a billing library is bundled only to support an internal
+        "ad-free" flag and is not used for any purchase flow.</li>
+    </ul>
+
+    <h2>2. Information We Access and How We Use It</h2>
+    <p>The table below lists every runtime/sensitive permission the App requests, exactly as declared in
+      the App's manifest, and what each one is used for.</p>
+    <table>
+      <tr><th>Permission</th><th>What it's used for</th><th>Leaves your device?</th></tr>
+      <tr><td>READ_CONTACTS, WRITE_CONTACTS</td><td>Show the caller's saved name on incoming calls; let you save, block, or edit a contact from the App; save a custom ringtone to a contact you choose</td><td>No — on-device only</td></tr>
+      <tr><td>READ_CALL_LOG</td><td>Show your Call History (missed/incoming/outgoing) inside the App</td><td>No — on-device only</td></tr>
+      <tr><td>READ_PHONE_STATE, ANSWER_PHONE_CALLS, MANAGE_OWN_CALLS, CALL_PHONE</td><td>Detect call state; let the App answer/manage calls through its dialer and in-call screen</td><td>No — used locally</td></tr>
+      <tr><td>POST_NOTIFICATIONS</td><td>Show spam-alert and caller-ID notifications</td><td>No</td></tr>
+      <tr><td>FOREGROUND_SERVICE, FOREGROUND_SERVICE_PHONE_CALL, WAKE_LOCK</td><td>Keep the in-call screen and call-screening service running reliably during an active call</td><td>No</td></tr>
+      <tr><td>USE_FULL_SCREEN_INTENT</td><td>Show the full-screen incoming-call / caller-ID screen</td><td>No</td></tr>
+      <tr><td>SET_WALLPAPER</td><td>Set a home screen and/or lock screen wallpaper when you tap <strong>Apply</strong></td><td>No</td></tr>
+      <tr><td>WRITE_SETTINGS ("Modify system settings")</td><td>Set your device's default ringtone, only when you ask the App to. You grant this in Android Settings and can revoke it at any time</td><td>No</td></tr>
+      <tr><td>WRITE_EXTERNAL_STORAGE (Android 9 and older only)</td><td>Save a ringtone file to your device's Ringtones folder so Android can use it</td><td>No</td></tr>
+    </table>
+    <p>None of the permissions above is used to send data off your device.</p>
+
+    <h3>Call Screening, Default Phone App, and In-Call Screen</h3>
+    <p>Spam Shield Pro can register as a <strong>call-screening app</strong> and can be set as your device's
+      <strong>default phone (dialer) app</strong>. When enabled, the App evaluates incoming numbers against
+      its local spam database and your settings to decide whether to allow, flag, or silently block a call —
+      entirely on your device. The App also shows its own in-call screen so you can see caller-ID and
+      spam-risk information while a call is active.</p>
+    <p>You can revoke the default-dialer role or disable call screening at any time in Android Settings →
+      Apps → Default apps, or from the App's own settings. We strongly recommend keeping your device's
+      standard emergency-calling capability available; see Section 8 (Important Safety Notice).</p>
+
+    <h3>Notification Access ("Unseen" feature) — Prominent Disclosure</h3>
+    <p>The App includes an optional feature ("Unseen") that uses Android's Notification Listener API to let
+      you review notification previews (e.g., message previews from your messaging apps) you have not yet
+      opened. <strong>This permission lets the App read the content of notifications posted by other apps on
+      your device.</strong></p>
+    <ul>
+      <li>Notification content read for this feature is processed and stored <strong>only on your
+        device</strong>, inside the App's own local "Unseen" list.</li>
+      <li>It is <strong>not</strong> uploaded to our servers, not sent to any third party, and not used for
+        advertising.</li>
+      <li>You grant this permission explicitly in Android Settings → Notification access, and can revoke it
+        at any time — doing so disables only the Unseen feature.</li>
+    </ul>
+
+    <h2>3. Ringtones &amp; Wallpapers</h2>
+    <p>The App includes an optional Ringtones &amp; Wallpapers ("Personalize") feature that lets you choose
+      ringtones for your device or for individual contacts, wallpapers for the App's call screen, and
+      wallpapers for your device's home and lock screen.</p>
+    <ul>
+      <li><strong>Content library.</strong> The ringtone and wallpaper library (the list of items, previews,
+        and the files themselves) is downloaded over HTTPS from <strong>Bunny.net</strong> (BunnyWay d.o.o.), a
+        content-delivery network. These requests carry only the standard technical data that any web request
+        carries — your IP address, basic device/app type information, and which file was requested. They
+        carry <strong>no</strong> contacts, call history, photos, or identifiers.</li>
+      <li><strong>Your own photos and audio.</strong> You can choose a photo with the Android Photo Picker,
+        take a picture with your device's camera app, or pick an audio file. The item you choose is copied
+        into the App's storage on your device and is <strong>never uploaded</strong>. The App has no gallery
+        (photo/media) or camera permission; Android gives it access only to the item you choose.</li>
+      <li><strong>Call-screen wallpapers.</strong> When you assign a wallpaper to a contact's call screen,
+        that assignment is stored locally on your device together with the contact's lookup key and name, so
+        the App can show it when that contact calls.</li>
+      <li><strong>Contact ringtones.</strong> A ringtone you assign to a contact is saved in that contact's
+        record in your device's Contacts app (Android's standard custom-ringtone field).</li>
+      <li><strong>Device settings.</strong> The App changes your default ringtone or your home/lock screen
+        wallpaper <strong>only when you ask it to</strong>.</li>
+      <li><strong>Rewarded unlocks.</strong> Some items unlock after you choose to watch a rewarded ad (served
+        by the advertising partners in Section 5). The record of which items you have unlocked is stored
+        only on your device.</li>
+    </ul>
+
+    <h2>4. On-Device Processing — What Never Leaves Your Device</h2>
+    <p>The following categories of data are processed <strong>locally only</strong> and are never
+      transmitted by the App to our servers or to any third party:</p>
+    <ul>
+      <li>Your contacts (names, numbers) and any edits you make to them.</li>
+      <li>Your call log / call history.</li>
+      <li>Phone numbers you look up, and the spam/caller-ID result returned (matched against a bundled seed
+        database and a local cache — no network request is made for a lookup).</li>
+      <li>Notification previews read for the "Unseen" feature.</li>
+      <li>Photos and audio files you pick or capture for ringtones and wallpapers.</li>
+      <li>Your call-screen wallpaper assignments (contact lookup key and name) and the list of items you have
+        unlocked.</li>
+    </ul>
+
+    <h2>5. Third-Party Advertising, Analytics, Attribution, and Content-Delivery Partners</h2>
+    <p>The App is supported by advertising and uses analytics/crash-reporting tools provided by the
+      following companies. Except for Bunny.net (see below), these providers may collect device and
+      advertising identifiers (such as your Android Advertising ID), general app-interaction/usage data, and
+      diagnostic/crash data, under their own privacy policies:</p>
+    <table>
+      <tr><th>Partner</th><th>Role</th><th>Privacy policy</th></tr>
+      <tr><td>Google (AdMob / Google Mobile Ads, Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google User Messaging Platform consent)</td><td>Advertising, ad consent management, analytics, crash reporting, remote configuration</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+      <tr><td>Meta / Meta Audience Network</td><td>Advertising</td><td><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">facebook.com/privacy/policy</a></td></tr>
+      <tr><td>AppLovin</td><td>Advertising, mediation</td><td><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">applovin.com/privacy</a></td></tr>
+      <tr><td>Adjust</td><td>Ad-attribution and analytics measurement</td><td><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener">adjust.com/terms/privacy-policy</a></td></tr>
+      <tr><td>Bunny.net (BunnyWay d.o.o.)</td><td>Content delivery for ringtones and wallpapers</td><td><a href="https://bunny.net/privacy/" target="_blank" rel="noopener">bunny.net/privacy</a></td></tr>
+    </table>
+    <p>Bunny.net only delivers ringtone and wallpaper files and receives only the technical request data
+      described in Section 3; it is not used for advertising or analytics.</p>
+    <p>Our advertising stack also integrates with Google's ad-mediation network, which may route ad
+      requests to additional certified mediation partners — <strong>Unity Ads, Pangle (ByteDance), Vungle
+      (Liftoff), and Mintegral</strong> — without requiring an App update. We also bundle the
+      <strong>AppsFlyer</strong> attribution SDK and a <strong>TikTok</strong> app identifier for potential
+      future attribution use; in the current version these are not configured with an active measurement
+      key and are not actively sending data. We list them here for transparency and will keep this section
+      accurate as our ad/attribution configuration changes.</p>
+    <p><strong>Advertising identifiers.</strong> Because of the SDKs above, the App requests the Android
+      Advertising ID permission and related Privacy Sandbox permissions. You can reset or opt out of
+      interest-based advertising for your device identifier in Android Settings → Privacy → Ads, or via the
+      consent/ad-settings screen the App may show you (EEA/UK users are shown a consent form via Google's
+      User Messaging Platform).</p>
+
+    <h2>6. How We Use Information</h2>
+    <p>Information collected by the third-party SDKs above is used to show and measure advertising,
+      understand how the App is used in aggregate so we can fix bugs and improve features, and diagnose
+      crashes. We do not use your contacts, call log, notification content, locally-matched caller-ID data,
+      or the photos and audio you pick for advertising.</p>
+
+    <h2>7. Data Sharing and Sale</h2>
+    <p>We do not sell your personal information. The only parties we share data with are the service
+      providers listed in Section 5, each acting for the purposes described above (advertising, analytics,
+      crash reporting, attribution, content delivery). We do not share your contacts, call log, notification
+      content, or the photos and audio you pick with anyone.</p>
+
+    <h2>8. Important Safety Notice</h2>
+    <div class="safety">Spam-call detection and call-screening are provided on a best-effort basis using a
+      local database and may not identify every spam or fraudulent call, and may occasionally flag a
+      legitimate call. <strong>Do not rely on this App for emergency communications.</strong> Always ensure
+      you can reach emergency services using your device's standard calling method, regardless of this
+      App's default-dialer or call-screening settings.</div>
+
+    <h2>9. Children's Privacy</h2>
+    <p>Spam Shield Pro is not directed at children under 13 (or the minimum age of digital consent in your
+      jurisdiction), and we do not knowingly collect personal information from children. If you believe a
+      child has provided us information, contact us and we will take appropriate action.</p>
+
+    <h2>10. Data Retention and Your Choices</h2>
+    <ul>
+      <li>There is no account to delete, because the App does not require one.</li>
+      <li>On-device data (cached contacts/call-log display data, the local "Unseen" list, copies of photos and
+        audio you picked, call-screen wallpaper assignments, and unlocked items) is removed when you
+        uninstall the App or clear its storage.</li>
+      <li>Some changes you make with Ringtones &amp; Wallpapers are stored outside the App and <strong>stay
+        after you uninstall it</strong>:
+        <ul>
+          <li>ringtone files saved in the shared <code>Ringtones/SpamShield</code> folder — delete them in the
+            Files app;</li>
+          <li>ringtones assigned to contacts — change them in the Contacts app;</li>
+          <li>your default ringtone and your device wallpaper — change them in Android Settings.</li>
+        </ul>
+      </li>
+      <li>Data held by the third-party SDKs in Section 5 is retained and deleted according to each
+        provider's own policy. You may reset your Android Advertising ID or limit ad tracking in your
+        device settings at any time.</li>
+      <li>To ask about or request deletion of any data associated with your device identifiers, email
+        <a href="mailto:thanhmichltd@gmail.com">thanhmichltd@gmail.com</a>.</li>
+      <li>Depending on your location, you may have rights to access, correct, delete, or restrict
+        processing of your personal information (e.g., under GDPR or CCPA/CPRA). Contact us to exercise
+        these rights; we will respond within a reasonable time.</li>
+    </ul>
+
+    <h2>11. Security</h2>
+    <p>We rely on industry-standard protections, including TLS (HTTPS) encryption for ringtone and wallpaper
+      downloads and for data in transit used by the third-party SDKs listed above. No method of transmission
+      or storage is 100% secure, and we cannot guarantee absolute security.</p>
+
+    <h2>12. International Data Transfers</h2>
+    <p>Some of the third-party providers listed in Section 5 may process data in countries other than your
+      own. Each provider maintains its own safeguards for international transfers, as described in their
+      respective privacy policies linked above.</p>
+
+    <h2>13. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as the App's features or third-party SDKs change. We will update
+      the "Effective date" above when we do. Continued use of the App after a change constitutes acceptance
+      of the updated policy.</p>
+
+    <h2>14. Contact Us</h2>
+    <p><strong>Thanh Mich LTD</strong><br>Email: <a href="mailto:thanhmichltd@gmail.com">thanhmichltd@gmail.com</a></p>
+
+    <footer>Spam Shield Pro — Privacy Policy · <a href="../terms/">Terms of Use</a> · © 2026 Thanh Mich LTD</footer>
+  </div>
+</div>
+</body>
+</html>
